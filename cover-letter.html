@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cover Letter - Dr. Jean Musoki</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #3498db;
+            --accent: #e74c3c;
+            --light: #ecf0f1;
+            --dark: #2c3e50;
+            --text: #2c3e50;
+            --bg: #ffffff;
+            --card-bg: #f8f9fa;
+            --shadow: rgba(0, 0, 0, 0.1);
+            --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .dark-mode {
+            --primary: #3498db;
+            --secondary: #2c3e50;
+            --text: #ecf0f1;
+            --bg: #1a1a2e;
+            --card-bg: #16213e;
+            --shadow: rgba(0, 0, 0, 0.3);
+            --light: #0f3460;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background-color: var(--bg);
+            transition: var(--transition);
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            border-radius: 15px;
+            box-shadow: 0 15px 35px var(--shadow);
+            overflow: hidden;
+        }
+
+        .letter-header {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 3rem;
+            text-align: center;
+        }
+
+        .letter-header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: white;
+        }
+
+        .letter-header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .letter-content {
+            padding: 3rem;
+        }
+
+        .letter-section {
+            margin-bottom: 2.5rem;
+        }
+
+        .letter-section h2 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .letter-section h2::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 50%;
+            height: 3px;
+            background-color: var(--accent);
+            border-radius: 2px;
+        }
+
+        .letter-section p {
+            margin-bottom: 1rem;
+            text-align: justify;
+        }
+
+        .highlight {
+            background-color: rgba(231, 76, 60, 0.1);
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+
+        .signature-block {
+            margin-top: 3rem;
+            text-align: right;
+        }
+
+        .signature {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-info {
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--light);
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .contact-item i {
+            color: var(--accent);
+            margin-right: 0.8rem;
+            font-size: 1.2rem;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 2rem;
+            padding: 0.8rem 1.8rem;
+            background-color: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+
+        .btn:hover {
+            background-color: var(--accent);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px var(--shadow);
+        }
+
+        .theme-toggle {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: var(--primary);
+            color: white;
+            border: none;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            cursor: pointer;
+            box-shadow: 0 4px 15px var(--shadow);
+            transition: var(--transition);
+            z-index: 100;
+        }
+
+        .theme-toggle:hover {
+            transform: rotate(30deg);
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 1rem;
+            }
+            
+            .letter-header, .letter-content {
+                padding: 2rem;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <button class="theme-toggle" id="themeToggle">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <div class="container">
+        <div class="letter-header">
+            <h1>Dr. Jean Musoki</h1>
+            <p>Medical Doctor | Internal Medicine Specialist</p>
+        </div>
+
+        <div class="letter-content">
+            <div class="letter-section">
+                <h2>Professional Introduction</h2>
+                <p>Dear Colleagues and Prospective Employers,</p>
+                <p>I am writing to express my sincere interest in opportunities where I can apply my extensive experience in internal medicine and patient care. With over <span class="highlight">15 years of dedicated medical practice</span>, I have developed a comprehensive skill set that combines clinical excellence with compassionate patient care.</p>
+            </div>
+
+            <div class="letter-section">
+                <h2>Professional Philosophy</h2>
+                <p>My approach to medicine is rooted in the belief that <span class="highlight">effective healthcare requires a partnership between physician and patient</span>. I prioritize building strong, trusting relationships with my patients, ensuring they feel heard, respected, and actively involved in their care decisions. This patient-centered approach has consistently resulted in improved health outcomes and high patient satisfaction scores throughout my career.</p>
+                <p>I firmly believe in treating the whole person, not just the disease. This holistic perspective allows me to address not only the immediate medical concerns but also the underlying factors that contribute to health and wellbeing.</p>
+            </div>
+
+            <div class="letter-section">
+                <h2>Clinical Expertise</h2>
+                <p>Throughout my career, I have developed specialized expertise in several areas:</p>
+                <p><strong>Complex Disease Management:</strong> I have successfully managed patients with multiple comorbidities, developing comprehensive treatment plans that address the interplay between various conditions while minimizing polypharmacy risks.</p>
+                <p><strong>Diagnostic Excellence:</strong> My rigorous training at Johns Hopkins Hospital honed my diagnostic abilities, allowing me to identify rare and complex conditions that others might miss.</p>
+                <p><strong>Preventive Medicine:</strong> I am passionate about preventive care and health maintenance, implementing evidence-based screening protocols and lifestyle interventions that reduce disease risk.</p>
+                <p><strong>Chronic Care Coordination:</strong> I excel at coordinating care across multiple specialists, ensuring seamless communication and integrated treatment approaches for patients with chronic conditions.</p>
+            </div>
+
+            <div class="letter-section">
+                <h2>Research & Academic Contributions</h2>
+                <p>Beyond clinical practice, I maintain an active interest in medical research and education. I have:</p>
+                <p>• Published <span class="highlight">12 peer-reviewed articles</span> in reputable medical journals on topics ranging from hypertension management to emerging infectious diseases</p>
+                <p>• Served as a clinical instructor for medical students and residents, mentoring the next generation of physicians</p>
+                <p>• Presented at numerous national and international medical conferences, sharing insights from my clinical experience and research findings</p>
+                <p>• Participated in clinical trials investigating novel treatments for diabetes and cardiovascular diseases</p>
+            </div>
+
+            <div class="letter-section">
+                <h2>Career Objectives</h2>
+                <p>I am seeking a position that allows me to:</p>
+                <p>• Provide high-quality, compassionate care to a diverse patient population</p>
+                <p>• Collaborate with a multidisciplinary team of healthcare professionals</p>
+                <p>• Contribute to medical education through teaching and mentorship</p>
+                <p>• Participate in clinical research that advances medical knowledge</p>
+                <p>• Implement innovative approaches to improve healthcare delivery and patient outcomes</p>
+            </div>
+
+            <div class="letter-section">
+                <h2>Why Choose My Services?</h2>
+                <p>Patients and employers choose me because I offer:</p>
+                <p>• <strong>Unwavering dedication</strong> to patient wellbeing and safety</p>
+                <p>• <strong>Exceptional diagnostic skills</strong> developed through extensive training and experience</p>
+                <p>• <strong>Cultural competence</strong> and ability to work effectively with diverse populations</p>
+                <p>• <strong>Strong communication skills</strong> that facilitate clear understanding and collaboration</p>
+                <p>• <strong>Commitment to lifelong learning</strong> and staying current with medical advancements</p>
+            </div>
+
+            <div class="signature-block">
+                <p class="signature">Sincerely,</p>
+                <p><strong>Dr. Jean Musoki</strong></p>
+                <p>MD, Internal Medicine Specialist</p>
+            </div>
+
+            <a href="index.html" class="btn"><i class="fas fa-arrow-left"></i> Back to Portfolio</a>
+
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+254 712 345 678</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>dr.musoki@medicalclinic.com</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>123 Medical Plaza, Nairobi, Kenya</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Theme Toggle Functionality
+        const themeToggle = document.getElementById('themeToggle');
+        const themeIcon = themeToggle.querySelector('i');
+        
+        themeToggle.addEventListener('click', () => {
+            document.body.classList.toggle('dark-mode');
+            
+            if (document.body.classList.contains('dark-mode')) {
+                themeIcon.classList.remove('fa-moon');
+                themeIcon.classList.add('fa-sun');
+                localStorage.setItem('theme', 'dark');
+            } else {
+                themeIcon.classList.remove('fa-sun');
+                themeIcon.classList.add('fa-moon');
+                localStorage.setItem('theme', 'light');
+            }
+        });
+
+        // Check for saved theme preference
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme === 'dark') {
+            document.body.classList.add('dark-mode');
+            themeIcon.classList.remove('fa-moon');
+            themeIcon.classList.add('fa-sun');
+        }
+    </script>
+</body>
+</html>
